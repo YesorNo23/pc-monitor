@@ -1,0 +1,13 @@
+{
+  "server_url": "https://pc-monitor.home.arpa/api/agent/report",
+  "api_key": "REPLACE_WITH_AGENT_API_KEY",
+  "agent_name": "",
+  "location": "",
+  "interval_seconds": 30,
+  "timeout_seconds": 10,
+  "send_processes": true,
+  "max_processes": 0,
+  "exclude_processes": [],
+  "slow_interval_seconds": 900,
+  "log_file": "agent.log"
+}

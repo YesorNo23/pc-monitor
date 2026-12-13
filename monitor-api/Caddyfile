@@ -1,0 +1,18 @@
+monitor.localhost, pc-monitor.localhost, pc-monitor.home.arpa {
+	tls internal
+	request_body {
+		max_size 32MB
+	}
+	handle /admin/api/* {
+		reverse_proxy app:8000
+	}
+	handle /api/* {
+		reverse_proxy app:8000
+	}
+	handle /up {
+		reverse_proxy app:8000
+	}
+	handle {
+		reverse_proxy web:80
+	}
+}

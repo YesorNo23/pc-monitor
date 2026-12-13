@@ -1,0 +1,19 @@
+# Laragon's default landing page is not part of PC Monitor.
+/index.php
+
+# Never publish local credentials or generated TLS authority material.
+/monitor-api/.env
+/monitor-api/.env.*
+!/monitor-api/.env.example
+/monitor-api/caddy-local-root.crt
+
+# Local dependencies and build output.
+/monitor-api/vendor/
+/monitor-api/node_modules/
+/monitor-web/node_modules/
+/monitor-web/dist/
+
+# Agent runtime identity, remote settings, and logs.
+/monitor-agent/**/agent_id
+/monitor-agent/**/remote.json
+/monitor-agent/**/agent.log
